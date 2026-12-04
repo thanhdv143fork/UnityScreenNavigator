@@ -43,3 +43,4 @@ Automatically updated by the [Sync Upstream](.github/workflows/sync-upstream.yml
 | 2026-11-30 11:43:48 | Haruma-K/UnityScreenNavigator | c7c0c36 | Already up to date |
 | 2026-12-01 19:26:31 | Haruma-K/UnityScreenNavigator | c7c0c36 | Already up to date |
 | 2026-12-03 00:36:38 | Haruma-K/UnityScreenNavigator | c7c0c36 | Already up to date |
+| 2026-12-04 03:16:14 | Haruma-K/UnityScreenNavigator | c7c0c36 | Already up to date |
